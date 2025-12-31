@@ -1,0 +1,20 @@
+D:\02. Programming\C#\Task Tracker\bin\Debug\net8.0-windows\Task Tracker.exe
+D:\02. Programming\C#\Task Tracker\bin\Debug\net8.0-windows\Task Tracker.deps.json
+D:\02. Programming\C#\Task Tracker\bin\Debug\net8.0-windows\Task Tracker.runtimeconfig.json
+D:\02. Programming\C#\Task Tracker\bin\Debug\net8.0-windows\Task Tracker.dll
+D:\02. Programming\C#\Task Tracker\bin\Debug\net8.0-windows\Task Tracker.pdb
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\App.g.cs
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker_MarkupCompile.cache
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker_MarkupCompile.lref
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\MainWindow.baml
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.g.resources
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.AssemblyInfoInputs.cache
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.AssemblyInfo.cs
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.csproj.CoreCompileInputs.cache
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.dll
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\refint\Task Tracker.dll
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.pdb
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\Task Tracker.genruntimeconfig.cache
+D:\02. Programming\C#\Task Tracker\obj\Debug\net8.0-windows\ref\Task Tracker.dll
